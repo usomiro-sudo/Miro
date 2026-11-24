@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-11-23T18:53:52.374627+00:00",
+  "coletado_em": "2026-11-24T18:31:48.626149+00:00",
   "concorrentes": {
     "seekdopa": {
       "nome": "Seekdopa",
@@ -21,45 +21,36 @@
           "url": null
         }
       ],
-      "promocoes_novas": [
-        "40% off Em peças selecionadas, até quinta, 12/11, às 10h. Ver feminino",
-        "40% off",
-        "Colete Run Preto R$ 300 R$ 500 40% off",
-        "R$ 300 R$ 500 40% off",
-        "Shorts Run Cinza Escuro R$ 300 R$ 500 40% off",
-        "Zip Jacket Preto R$ 390 R$ 650 40% off",
-        "R$ 390 R$ 650 40% off",
-        "Crop Race Azul Claro R$ 318 R$ 530 40% off"
-      ],
-      "promocoes_encerradas": [
-        "20% off",
-        "Até 30% off",
-        "Crop Race Cinza Escuro R$ 424 R$ 530 20% off",
-        "Fase 3 Até 30% off Em peças selecionadas. Ver masculino Ver feminino Ver tudo →",
-        "Novembro 26 Black November Fase 3 Até 30% off Em peças selecionadas. Ver masculino Ver feminino Ver tudo →",
-        "R$ 392 R$ 490 20% off",
-        "R$ 424 R$ 530 20% off",
-        "Shorts Speed Marathon Cinza Escuro R$ 392 R$ 490 20% off"
-      ],
+      "promocoes_novas": [],
+      "promocoes_encerradas": [],
       "lancamentos_novos": []
     },
     "woom": {
       "nome": "Woom",
       "url": "https://www.woom.com.br",
-      "erro": "falha ao acessar a home page",
-      "promocoes": [],
-      "lancamentos": [],
-      "promocoes_novas": [],
-      "promocoes_encerradas": [
-        "27% OFF",
+      "erro": null,
+      "promocoes": [
         "BLACK FRIDAY",
-        "BLACK FRIDAY Ver tudo",
         "BLACK FRIDAY Ver tudo Triathlon Ciclismo Corrida Casual Natação",
-        "Black Friday",
-        "Destaque Black Friday",
+        "BLACK FRIDAY Ver tudo",
+        "FRETE GRÁTIS COMPRAS ACIMA DE R$599 TROCA GRÁTIS EM 7 DIAS PAGUE EM ATÉ 12x SEM JUROS LOJA 100% SEGURA",
         "FRETE GRÁTIS COMPRAS ACIMA DE R$599",
-        "FRETE GRÁTIS COMPRAS ACIMA DE R$599 TROCA GRÁTIS EM 7 DIAS PAGUE EM ATÉ 12x SEM JUROS LOJA 100% SEGURA"
+        "Destaque Black Friday",
+        "Black Friday",
+        "27% OFF"
       ],
+      "lancamentos": [],
+      "promocoes_novas": [
+        "BLACK FRIDAY",
+        "BLACK FRIDAY Ver tudo Triathlon Ciclismo Corrida Casual Natação",
+        "BLACK FRIDAY Ver tudo",
+        "FRETE GRÁTIS COMPRAS ACIMA DE R$599 TROCA GRÁTIS EM 7 DIAS PAGUE EM ATÉ 12x SEM JUROS LOJA 100% SEGURA",
+        "FRETE GRÁTIS COMPRAS ACIMA DE R$599",
+        "Destaque Black Friday",
+        "Black Friday",
+        "27% OFF"
+      ],
+      "promocoes_encerradas": [],
       "lancamentos_novos": []
     },
     "vorr": {
@@ -102,15 +93,9 @@
           "url": null
         }
       ],
-      "promocoes_novas": [
-        "SÓ HOJE: 10% OFF aplicado no carrinho"
-      ],
-      "promocoes_encerradas": [
-        "GANHE 12% OFF"
-      ],
-      "lancamentos_novos": [
-        "BLACK ANTECIPADA MAIS VENDIDOS LANÇAMENTOS KITS ATÉ 20% OFF CLUBE. DE BENEFÍCIOS JORNAL ENDÖRFINA"
-      ]
+      "promocoes_novas": [],
+      "promocoes_encerradas": [],
+      "lancamentos_novos": []
     },
     "nike": {
       "nome": "Nike",
