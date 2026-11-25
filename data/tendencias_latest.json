@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-11-24T18:31:48.626149+00:00",
+  "coletado_em": "2026-11-25T17:44:02.311808+00:00",
   "concorrentes": {
     "seekdopa": {
       "nome": "Seekdopa",
@@ -37,20 +37,15 @@
         "FRETE GRÁTIS COMPRAS ACIMA DE R$599",
         "Destaque Black Friday",
         "Black Friday",
-        "27% OFF"
+        "25% OFF"
       ],
       "lancamentos": [],
       "promocoes_novas": [
-        "BLACK FRIDAY",
-        "BLACK FRIDAY Ver tudo Triathlon Ciclismo Corrida Casual Natação",
-        "BLACK FRIDAY Ver tudo",
-        "FRETE GRÁTIS COMPRAS ACIMA DE R$599 TROCA GRÁTIS EM 7 DIAS PAGUE EM ATÉ 12x SEM JUROS LOJA 100% SEGURA",
-        "FRETE GRÁTIS COMPRAS ACIMA DE R$599",
-        "Destaque Black Friday",
-        "Black Friday",
+        "25% OFF"
+      ],
+      "promocoes_encerradas": [
         "27% OFF"
       ],
-      "promocoes_encerradas": [],
       "lancamentos_novos": []
     },
     "vorr": {
@@ -65,7 +60,7 @@
         "BLACK até 60% OFF Frete Grátis reduzido para R$299 Cashback de 15% em todas as compras! Pagamento no PIX com 5% Extra",
         "BLACK até 60% OFF",
         "Frete Grátis reduzido para R$299",
-        "SÓ HOJE: 10% OFF aplicado no carrinho"
+        "GANHE 12% OFF"
       ],
       "lancamentos": [
         {
@@ -77,25 +72,44 @@
           "url": null
         },
         {
-          "texto": "LANÇAMENTOS VER MAIS LANÇAMENTOS VER MAIS",
+          "texto": "compra rápida + Lançamento BOLSA ÜRBAN CAMURÇA - AREIA R$ 901,55 no pix ou R$ 739,27 CLUBE. ou 6x de R$ 158,17 sem juros",
           "url": null
         },
         {
-          "texto": "LANÇAMENTOS VER MAIS",
+          "texto": "compra rápida + Lançamento",
           "url": null
         },
         {
-          "texto": "LANÇAMENTOS",
+          "texto": "Lançamento",
           "url": null
         },
         {
-          "texto": "BLACK ANTECIPADA MAIS VENDIDOS LANÇAMENTOS KITS ATÉ 20% OFF CLUBE. DE BENEFÍCIOS JORNAL ENDÖRFINA",
+          "texto": "compra rápida + Lançamento BLACK 10% OFF",
+          "url": null
+        },
+        {
+          "texto": "Lançamento BLACK 10% OFF",
+          "url": null
+        },
+        {
+          "texto": "compra rápida + Lançamento BOLSA AERO RIPSTOP E COURO LEGÍTIMO - PRETO R$ 852,15 no pix ou R$ 698,76 CLUBE. ou 6x de R$ 149,50 sem juros",
           "url": null
         }
       ],
-      "promocoes_novas": [],
-      "promocoes_encerradas": [],
-      "lancamentos_novos": []
+      "promocoes_novas": [
+        "GANHE 12% OFF"
+      ],
+      "promocoes_encerradas": [
+        "SÓ HOJE: 10% OFF aplicado no carrinho"
+      ],
+      "lancamentos_novos": [
+        "compra rápida + Lançamento BOLSA ÜRBAN CAMURÇA - AREIA R$ 901,55 no pix ou R$ 739,27 CLUBE. ou 6x de R$ 158,17 sem juros",
+        "compra rápida + Lançamento",
+        "Lançamento",
+        "compra rápida + Lançamento BLACK 10% OFF",
+        "Lançamento BLACK 10% OFF",
+        "compra rápida + Lançamento BOLSA AERO RIPSTOP E COURO LEGÍTIMO - PRETO R$ 852,15 no pix ou R$ 698,76 CLUBE. ou 6x de R$ 149,50 sem juros"
+      ]
     },
     "nike": {
       "nome": "Nike",
