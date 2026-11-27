@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-11-26T17:28:04.528924+00:00",
+  "coletado_em": "2026-11-27T17:07:02.432750+00:00",
   "concorrentes": {
     "seekdopa": {
       "nome": "Seekdopa",
@@ -8,12 +8,12 @@
       "promocoes": [
         "40% off Em peças selecionadas, até quinta, 12/11, às 10h. Ver feminino",
         "40% off",
-        "Shorts Run Cinza Escuro R$ 300 R$ 500 40% off",
-        "R$ 300 R$ 500 40% off",
-        "Crop Race Azul Claro R$ 318 R$ 530 40% off",
-        "R$ 318 R$ 530 40% off",
-        "Camiseta Race Branco R$ 192 R$ 320 40% off",
-        "R$ 192 R$ 320 40% off"
+        "Shorts Run Cinza Escuro R$ 200 R$ 500 60% off",
+        "R$ 200 R$ 500 60% off",
+        "60% off",
+        "Colete Run Preto R$ 200 R$ 500 60% off",
+        "Crop Race Azul Claro R$ 212 R$ 530 60% off",
+        "R$ 212 R$ 530 60% off"
       ],
       "lancamentos": [
         {
@@ -22,14 +22,20 @@
         }
       ],
       "promocoes_novas": [
-        "R$ 318 R$ 530 40% off",
-        "Camiseta Race Branco R$ 192 R$ 320 40% off",
-        "R$ 192 R$ 320 40% off"
+        "Shorts Run Cinza Escuro R$ 200 R$ 500 60% off",
+        "R$ 200 R$ 500 60% off",
+        "60% off",
+        "Colete Run Preto R$ 200 R$ 500 60% off",
+        "Crop Race Azul Claro R$ 212 R$ 530 60% off",
+        "R$ 212 R$ 530 60% off"
       ],
       "promocoes_encerradas": [
-        "Colete Run Preto R$ 300 R$ 500 40% off",
-        "R$ 390 R$ 650 40% off",
-        "Zip Jacket Preto R$ 390 R$ 650 40% off"
+        "Camiseta Race Branco R$ 192 R$ 320 40% off",
+        "Crop Race Azul Claro R$ 318 R$ 530 40% off",
+        "R$ 192 R$ 320 40% off",
+        "R$ 300 R$ 500 40% off",
+        "R$ 318 R$ 530 40% off",
+        "Shorts Run Cinza Escuro R$ 300 R$ 500 40% off"
       ],
       "lancamentos_novos": []
     },
@@ -76,11 +82,11 @@
           "url": null
         },
         {
-          "texto": "compra rápida + Lançamento BOLSA ÜRBAN CAMURÇA - AREIA R$ 901,55 no pix ou R$ 739,27 CLUBE. ou 6x de R$ 158,17 sem juros",
+          "texto": "compra rápida + Lançamento BLACK 10% OFF",
           "url": null
         },
         {
-          "texto": "compra rápida + Lançamento",
+          "texto": "Lançamento BLACK 10% OFF",
           "url": null
         },
         {
@@ -88,11 +94,11 @@
           "url": null
         },
         {
-          "texto": "compra rápida + Lançamento BLACK 10% OFF",
+          "texto": "compra rápida + Lançamento BLACK 20% OFF",
           "url": null
         },
         {
-          "texto": "Lançamento BLACK 10% OFF",
+          "texto": "Lançamento BLACK 20% OFF",
           "url": null
         },
         {
@@ -102,7 +108,10 @@
       ],
       "promocoes_novas": [],
       "promocoes_encerradas": [],
-      "lancamentos_novos": []
+      "lancamentos_novos": [
+        "compra rápida + Lançamento BLACK 20% OFF",
+        "Lançamento BLACK 20% OFF"
+      ]
     },
     "nike": {
       "nome": "Nike",
