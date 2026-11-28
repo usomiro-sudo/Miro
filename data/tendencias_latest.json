@@ -1,43 +1,53 @@
 {
-  "coletado_em": "2026-11-27T17:07:02.432750+00:00",
+  "coletado_em": "2026-11-28T15:54:48.303981+00:00",
   "concorrentes": {
     "seekdopa": {
       "nome": "Seekdopa",
       "url": "https://seekdopa.com",
       "erro": null,
       "promocoes": [
-        "40% off Em peças selecionadas, até quinta, 12/11, às 10h. Ver feminino",
-        "40% off",
-        "Shorts Run Cinza Escuro R$ 200 R$ 500 60% off",
-        "R$ 200 R$ 500 60% off",
-        "60% off",
-        "Colete Run Preto R$ 200 R$ 500 60% off",
-        "Crop Race Azul Claro R$ 212 R$ 530 60% off",
-        "R$ 212 R$ 530 60% off"
+        "Shorts Speed Marathon R$ 525,00 | R$ 462,00 MEMBROS TÊM 12% OFF LOGIN SEJA MEMBRO / P M G XG XXG",
+        "R$ 525,00 | R$ 462,00 MEMBROS TÊM 12% OFF LOGIN SEJA MEMBRO / P M G XG XXG",
+        "R$ 525,00 | R$ 462,00 MEMBROS TÊM 12% OFF LOGIN SEJA MEMBRO /",
+        "| R$ 462,00 MEMBROS TÊM 12% OFF LOGIN SEJA MEMBRO",
+        "MEMBROS TÊM 12% OFF LOGIN SEJA MEMBRO",
+        "MEMBROS TÊM 12% OFF",
+        "Regata Run R$ 400,00 | R$ 352,00 MEMBROS TÊM 12% OFF LOGIN SEJA MEMBRO / P M G XG",
+        "R$ 400,00 | R$ 352,00 MEMBROS TÊM 12% OFF LOGIN SEJA MEMBRO / P M G XG"
       ],
       "lancamentos": [
+        {
+          "texto": "New Arrivals Ver tudo → ← →",
+          "url": null
+        },
         {
           "texto": "New Arrivals",
           "url": null
         }
       ],
       "promocoes_novas": [
-        "Shorts Run Cinza Escuro R$ 200 R$ 500 60% off",
-        "R$ 200 R$ 500 60% off",
+        "Shorts Speed Marathon R$ 525,00 | R$ 462,00 MEMBROS TÊM 12% OFF LOGIN SEJA MEMBRO / P M G XG XXG",
+        "R$ 525,00 | R$ 462,00 MEMBROS TÊM 12% OFF LOGIN SEJA MEMBRO / P M G XG XXG",
+        "R$ 525,00 | R$ 462,00 MEMBROS TÊM 12% OFF LOGIN SEJA MEMBRO /",
+        "| R$ 462,00 MEMBROS TÊM 12% OFF LOGIN SEJA MEMBRO",
+        "MEMBROS TÊM 12% OFF LOGIN SEJA MEMBRO",
+        "MEMBROS TÊM 12% OFF",
+        "Regata Run R$ 400,00 | R$ 352,00 MEMBROS TÊM 12% OFF LOGIN SEJA MEMBRO / P M G XG",
+        "R$ 400,00 | R$ 352,00 MEMBROS TÊM 12% OFF LOGIN SEJA MEMBRO / P M G XG"
+      ],
+      "promocoes_encerradas": [
+        "40% off",
+        "40% off Em peças selecionadas, até quinta, 12/11, às 10h. Ver feminino",
         "60% off",
         "Colete Run Preto R$ 200 R$ 500 60% off",
         "Crop Race Azul Claro R$ 212 R$ 530 60% off",
-        "R$ 212 R$ 530 60% off"
+        "R$ 200 R$ 500 60% off",
+        "R$ 212 R$ 530 60% off",
+        "Shorts Run Cinza Escuro R$ 200 R$ 500 60% off"
       ],
-      "promocoes_encerradas": [
-        "Camiseta Race Branco R$ 192 R$ 320 40% off",
-        "Crop Race Azul Claro R$ 318 R$ 530 40% off",
-        "R$ 192 R$ 320 40% off",
-        "R$ 300 R$ 500 40% off",
-        "R$ 318 R$ 530 40% off",
-        "Shorts Run Cinza Escuro R$ 300 R$ 500 40% off"
-      ],
-      "lancamentos_novos": []
+      "lancamentos_novos": [
+        "New Arrivals Ver tudo → ← →"
+      ]
     },
     "woom": {
       "nome": "Woom",
@@ -63,14 +73,14 @@
       "url": "https://www.vorr.com.br",
       "erro": null,
       "promocoes": [
-        "FRETE GRÁTIS | ACIMA DE R$299 GANHE 12% OFF | CUPOM: BEMVINDO COMPRAS NO PIX | GANHE 5% EXTRA",
-        "FRETE GRÁTIS | ACIMA DE R$299",
-        "GANHE 12% OFF | CUPOM: BEMVINDO",
-        "4 notificações BLACK até 60% OFF Frete Grátis reduzido para R$299 Cashback de 15% em todas as compras! Pagamento no PIX com 5% Extra",
-        "BLACK até 60% OFF Frete Grátis reduzido para R$299 Cashback de 15% em todas as compras! Pagamento no PIX com 5% Extra",
-        "BLACK até 60% OFF",
-        "Frete Grátis reduzido para R$299",
-        "GANHE 12% OFF"
+        "FRETE GRÁTIS | VÁLIDO EM TODO O SITE CASHBACK ACELERADO | 20% DE VOLTA COMPRAS NO PIX | GANHE 5% EXTRA",
+        "FRETE GRÁTIS | VÁLIDO EM TODO O SITE",
+        "3 notificações Black 60% OFF + 15% Extra Frete Grátis liberado no site! Cashback acelerado: Ganhe 20% de volta!",
+        "Black 60% OFF + 15% Extra Frete Grátis liberado no site! Cashback acelerado: Ganhe 20% de volta!",
+        "Black 60% OFF + 15% Extra",
+        "Frete Grátis liberado no site!",
+        "GANHE 12% OFF",
+        "ATÉ 60% OFF + 15% EXTRA 2 peças +5% EXTRA 3 peças +10% EXTRA 4 ou mais +15% EXTRA Cupom automático no  carrinho. Não acumulativo."
       ],
       "lancamentos": [
         {
@@ -94,23 +104,38 @@
           "url": null
         },
         {
-          "texto": "compra rápida + Lançamento BLACK 20% OFF",
-          "url": null
-        },
-        {
-          "texto": "Lançamento BLACK 20% OFF",
-          "url": null
-        },
-        {
           "texto": "compra rápida + Lançamento BOLSA AERO RIPSTOP E COURO LEGÍTIMO - PRETO R$ 852,15 no pix ou R$ 698,76 CLUBE. ou 6x de R$ 149,50 sem juros",
+          "url": null
+        },
+        {
+          "texto": "compra rápida + Lançamento",
+          "url": null
+        },
+        {
+          "texto": "compra rápida + Lançamento BLACK 20% OFF",
           "url": null
         }
       ],
-      "promocoes_novas": [],
-      "promocoes_encerradas": [],
+      "promocoes_novas": [
+        "FRETE GRÁTIS | VÁLIDO EM TODO O SITE CASHBACK ACELERADO | 20% DE VOLTA COMPRAS NO PIX | GANHE 5% EXTRA",
+        "FRETE GRÁTIS | VÁLIDO EM TODO O SITE",
+        "3 notificações Black 60% OFF + 15% Extra Frete Grátis liberado no site! Cashback acelerado: Ganhe 20% de volta!",
+        "Black 60% OFF + 15% Extra Frete Grátis liberado no site! Cashback acelerado: Ganhe 20% de volta!",
+        "Black 60% OFF + 15% Extra",
+        "Frete Grátis liberado no site!",
+        "ATÉ 60% OFF + 15% EXTRA 2 peças +5% EXTRA 3 peças +10% EXTRA 4 ou mais +15% EXTRA Cupom automático no  carrinho. Não acumulativo."
+      ],
+      "promocoes_encerradas": [
+        "4 notificações BLACK até 60% OFF Frete Grátis reduzido para R$299 Cashback de 15% em todas as compras! Pagamento no PIX com 5% Extra",
+        "BLACK até 60% OFF",
+        "BLACK até 60% OFF Frete Grátis reduzido para R$299 Cashback de 15% em todas as compras! Pagamento no PIX com 5% Extra",
+        "FRETE GRÁTIS | ACIMA DE R$299",
+        "FRETE GRÁTIS | ACIMA DE R$299 GANHE 12% OFF | CUPOM: BEMVINDO COMPRAS NO PIX | GANHE 5% EXTRA",
+        "Frete Grátis reduzido para R$299",
+        "GANHE 12% OFF | CUPOM: BEMVINDO"
+      ],
       "lancamentos_novos": [
-        "compra rápida + Lançamento BLACK 20% OFF",
-        "Lançamento BLACK 20% OFF"
+        "compra rápida + Lançamento"
       ]
     },
     "nike": {
