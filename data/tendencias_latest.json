@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-03T08:34:08.878155+00:00",
+  "coletado_em": "2026-12-04T15:35:14.029214+00:00",
   "concorrentes": {
     "seekdopa": {
       "nome": "Seekdopa",
@@ -96,15 +96,9 @@
           "url": null
         }
       ],
-      "promocoes_novas": [
-        "SÓ HOJE: 10% OFF aplicado no carrinho"
-      ],
-      "promocoes_encerradas": [
-        "compra rápida + 50% OFF 50% OFF CALÇA FOZ ALGODÃO - MARROM R$ 231,33 no pix ou R$ 231,33 CLUBE. R$ 487,00 ou 2x de R$ 121,75 sem juros"
-      ],
-      "lancamentos_novos": [
-        "compra rápida + Lançamento MOCHILA AERO RIPSTOP E COURO LEGÍTIMO - PRETO R$ 664,05 no pix ou R$ 544,52 CLUBE. ou 6x de R$ 116,50 sem juros"
-      ]
+      "promocoes_novas": [],
+      "promocoes_encerradas": [],
+      "lancamentos_novos": []
     },
     "nike": {
       "nome": "Nike",
