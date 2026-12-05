@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-04T15:35:14.029214+00:00",
+  "coletado_em": "2026-12-05T16:01:40.822028+00:00",
   "concorrentes": {
     "seekdopa": {
       "nome": "Seekdopa",
@@ -92,13 +92,15 @@
           "url": null
         },
         {
-          "texto": "compra rápida + Lançamento MOCHILA AERO RIPSTOP E COURO LEGÍTIMO - PRETO R$ 664,05 no pix ou R$ 544,52 CLUBE. ou 6x de R$ 116,50 sem juros",
+          "texto": "compra rápida + Lançamento BOLSA AERO RIPSTOP E COURO LEGÍTIMO - PRETO R$ 852,15 no pix ou R$ 698,76 CLUBE. ou 6x de R$ 149,50 sem juros",
           "url": null
         }
       ],
       "promocoes_novas": [],
       "promocoes_encerradas": [],
-      "lancamentos_novos": []
+      "lancamentos_novos": [
+        "compra rápida + Lançamento BOLSA AERO RIPSTOP E COURO LEGÍTIMO - PRETO R$ 852,15 no pix ou R$ 698,76 CLUBE. ou 6x de R$ 149,50 sem juros"
+      ]
     },
     "nike": {
       "nome": "Nike",
