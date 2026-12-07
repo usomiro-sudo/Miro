@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-16",
+  "atualizado_em": "2026-12-07",
   "descricao": "Maratonas (42K) do Brasil. A tela do calendario MIRO le este arquivo. Provas que ja passaram sao escondidas pela propria tela. Fontes: sites oficiais, Ticket Sports, Sympla, Sprinta, Road Runners, running.life.",
   "provas": [
     {
@@ -367,8 +367,8 @@
       "uf": "RJ",
       "name": "Maratona do Rio",
       "city": "Rio de Janeiro",
-      "date": "2027-05-27",
-      "dateLabel": "27 a 30 de maio de 2027 (dia dos 42K a confirmar)",
+      "date": "2027-05-30",
+      "dateLabel": "30 de maio de 2027 (evento de 27 a 30/05)",
       "distancia": "42K",
       "url": "https://maratonadorio.com.br/pt/corrida/42k-2027"
     },
@@ -497,8 +497,8 @@
       "uf": "RS",
       "name": "New Balance 42K Porto Alegre",
       "city": "Porto Alegre",
-      "date": "2027-08-21",
-      "dateLabel": "21 de agosto de 2027 (dia dos 42K a confirmar)",
+      "date": "2027-08-22",
+      "dateLabel": "22 de agosto de 2027 (evento em 21 e 22/08)",
       "distancia": "42K",
       "url": "https://www.ticketsports.com.br/e/NEW+BALANCE+42K+PORTO+ALEGRE+2027-87987"
     },
