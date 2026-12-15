@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-13T22:28:43.071796+00:00",
+  "coletado_em": "2026-12-15T03:03:21.705177+00:00",
   "concorrentes": {
     "seekdopa": {
       "nome": "Seekdopa",
@@ -32,23 +32,18 @@
     "woom": {
       "nome": "Woom",
       "url": "https://www.woom.com.br",
-      "erro": null,
-      "promocoes": [
-        "FRETE GRÁTIS COMPRAS ACIMA DE R$599 TROCA GRÁTIS EM 7 DIAS PAGUE EM ATÉ 12x SEM JUROS LOJA 100% SEGURA",
-        "FRETE GRÁTIS COMPRAS ACIMA DE R$599",
-        "R$1.799,90 R$ 1.709 , 91 à vista com desconto Pix - Vindi ou 12 x de R$ 149 , 99 Sem juros Cartão Visa",
-        "R$ 1.709 , 91 à vista com desconto Pix - Vindi ou 12 x de R$ 149 , 99 Sem juros Cartão Visa",
-        "com desconto",
-        "desconto"
-      ],
+      "erro": "falha ao acessar a home page",
+      "promocoes": [],
       "lancamentos": [],
-      "promocoes_novas": [
-        "R$1.799,90 R$ 1.709 , 91 à vista com desconto Pix - Vindi ou 12 x de R$ 149 , 99 Sem juros Cartão Visa",
+      "promocoes_novas": [],
+      "promocoes_encerradas": [
+        "FRETE GRÁTIS COMPRAS ACIMA DE R$599",
+        "FRETE GRÁTIS COMPRAS ACIMA DE R$599 TROCA GRÁTIS EM 7 DIAS PAGUE EM ATÉ 12x SEM JUROS LOJA 100% SEGURA",
         "R$ 1.709 , 91 à vista com desconto Pix - Vindi ou 12 x de R$ 149 , 99 Sem juros Cartão Visa",
+        "R$1.799,90 R$ 1.709 , 91 à vista com desconto Pix - Vindi ou 12 x de R$ 149 , 99 Sem juros Cartão Visa",
         "com desconto",
         "desconto"
       ],
-      "promocoes_encerradas": [],
       "lancamentos_novos": []
     },
     "vorr": {
@@ -56,11 +51,11 @@
       "url": "https://www.vorr.com.br",
       "erro": null,
       "promocoes": [
-        "FRETE GRÁTIS | SEM MÍNIMO ATÉ 13/12 CASHBACK | 30% DE VOLTA COMPRAS NO PIX | GANHE 5% EXTRA",
-        "FRETE GRÁTIS | SEM MÍNIMO ATÉ 13/12",
-        "3 notificações Sorteio da bike: a cada R$400, 1 voucher Frete Grátis sem mínimo até 13/12 Cashback: ganhe 30% de volta",
-        "Sorteio da bike: a cada R$400, 1 voucher Frete Grátis sem mínimo até 13/12 Cashback: ganhe 30% de volta",
-        "Frete Grátis sem mínimo até 13/12",
+        "FRETE GRÁTIS | ACIMA DE R$399 CASHBACK | 15% DE VOLTA COMPRAS NO PIX | GANHE 5% EXTRA",
+        "FRETE GRÁTIS | ACIMA DE R$399",
+        "3 notificações Sorteio da bike: a cada R$400, 1 voucher Frete Grátis acima de R$399 Cashback: ganhe 15% de volta",
+        "Sorteio da bike: a cada R$400, 1 voucher Frete Grátis acima de R$399 Cashback: ganhe 15% de volta",
+        "Frete Grátis acima de R$399",
         "GANHE 12% OFF",
         "CLUBE. Vörr | 18% OFF o ano todo + R$ 299 de volta",
         "compra rápida + 40% OFF 40% OFF CALÇA FOZ ALGODÃO - MARROM R$ 277,59 no pix ou R$ 277,59 CLUBE. R$ 487,00 ou 2x de R$ 146,10 sem juros"
@@ -91,21 +86,32 @@
           "url": null
         },
         {
-          "texto": "compra rápida + Lançamento PRÉ-VENDA VESTIDO FLUX POLIAMIDA - CHUMBO R$ 472,15 no pix ou R$ 387,16 CLUBE. ou 4x de R$ 124,25 sem juros",
+          "texto": "compra rápida + Lançamento VESTIDO FLUX POLIAMIDA - CHUMBO R$ 567,15 no pix ou R$ 465,06 CLUBE. ou 5x de R$ 119,40 sem juros",
           "url": null
         },
         {
-          "texto": "compra rápida + Lançamento PRÉ-VENDA VESTIDO FLUX POLIAMIDA - PRETO R$ 472,15 no pix ou R$ 387,16 CLUBE. ou 4x de R$ 124,25 sem juros",
+          "texto": "compra rápida + Lançamento VESTIDO FLUX POLIAMIDA - PRETO R$ 567,15 no pix ou R$ 465,06 CLUBE. ou 5x de R$ 119,40 sem juros",
           "url": null
         }
       ],
       "promocoes_novas": [
-        "compra rápida + 40% OFF 40% OFF CALÇA FOZ ALGODÃO - MARROM R$ 277,59 no pix ou R$ 277,59 CLUBE. R$ 487,00 ou 2x de R$ 146,10 sem juros"
+        "FRETE GRÁTIS | ACIMA DE R$399 CASHBACK | 15% DE VOLTA COMPRAS NO PIX | GANHE 5% EXTRA",
+        "FRETE GRÁTIS | ACIMA DE R$399",
+        "3 notificações Sorteio da bike: a cada R$400, 1 voucher Frete Grátis acima de R$399 Cashback: ganhe 15% de volta",
+        "Sorteio da bike: a cada R$400, 1 voucher Frete Grátis acima de R$399 Cashback: ganhe 15% de volta",
+        "Frete Grátis acima de R$399"
       ],
       "promocoes_encerradas": [
-        "SÓ HOJE: 10% OFF aplicado no carrinho"
+        "3 notificações Sorteio da bike: a cada R$400, 1 voucher Frete Grátis sem mínimo até 13/12 Cashback: ganhe 30% de volta",
+        "FRETE GRÁTIS | SEM MÍNIMO ATÉ 13/12",
+        "FRETE GRÁTIS | SEM MÍNIMO ATÉ 13/12 CASHBACK | 30% DE VOLTA COMPRAS NO PIX | GANHE 5% EXTRA",
+        "Frete Grátis sem mínimo até 13/12",
+        "Sorteio da bike: a cada R$400, 1 voucher Frete Grátis sem mínimo até 13/12 Cashback: ganhe 30% de volta"
       ],
-      "lancamentos_novos": []
+      "lancamentos_novos": [
+        "compra rápida + Lançamento VESTIDO FLUX POLIAMIDA - CHUMBO R$ 567,15 no pix ou R$ 465,06 CLUBE. ou 5x de R$ 119,40 sem juros",
+        "compra rápida + Lançamento VESTIDO FLUX POLIAMIDA - PRETO R$ 567,15 no pix ou R$ 465,06 CLUBE. ou 5x de R$ 119,40 sem juros"
+      ]
     },
     "nike": {
       "nome": "Nike",
