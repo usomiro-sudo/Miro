@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-17T13:55:18.239870+00:00",
+  "coletado_em": "2026-12-18T13:32:40.755312+00:00",
   "concorrentes": {
     "seekdopa": {
       "nome": "Seekdopa",
@@ -57,7 +57,7 @@
         "SÓ HOJE: 10% OFF aplicado no carrinho",
         "GANHE 12% OFF",
         "CLUBE. Vörr | 18% OFF o ano todo + R$ 299 de volta",
-        "compra rápida + 40% OFF 40% OFF CALÇA FOZ ALGODÃO - CARAMELO R$ 277,59 no pix ou R$ 277,59 CLUBE. R$ 487,00 ou 2x de R$ 146,10 sem juros",
+        "compra rápida + 40% OFF 40% OFF CALÇA FOZ ALGODÃO - CARAMELO R$ 277,59 no pix R$ 487,00 ou 2x de R$ 146,10 sem juros",
         "compra rápida + 40% OFF"
       ],
       "lancamentos": [
@@ -70,11 +70,11 @@
           "url": null
         },
         {
-          "texto": "compra rápida + Lançamento BLUSA ENDORFINA INFANTIL ALGODÃO - MARROM R$ 313,41 no pix ou R$ 256,99 CLUBE. ou 3x de R$ 109,97 sem juros",
+          "texto": "compra rápida + Lançamento Mais vendido",
           "url": null
         },
         {
-          "texto": "compra rápida + Lançamento",
+          "texto": "Lançamento Mais vendido",
           "url": null
         },
         {
@@ -82,21 +82,29 @@
           "url": null
         },
         {
-          "texto": "compra rápida + Lançamento BLUSA SINGULAR INFANTIL 100% ALGODÃO - MARROM R$ 275,41 no pix ou R$ 225,83 CLUBE. ou 2x de R$ 144,95 sem juros",
+          "texto": "compra rápida + Lançamento",
+          "url": null
+        },
+        {
+          "texto": "compra rápida + Lançamento CAMISETA ESSENCIAL ALGODÃO PIMA ZERØ - PRETO R$ 244,15 no pix ou R$ 200,20 CLUBE. ou 2x de R$ 128,50 sem juros",
           "url": null
         },
         {
           "texto": "compra rápida + Lançamento VESTIDO FLUX POLIAMIDA - CHUMBO R$ 567,15 no pix ou R$ 465,06 CLUBE. ou 5x de R$ 119,40 sem juros",
           "url": null
-        },
-        {
-          "texto": "compra rápida + Lançamento VESTIDO FLUX POLIAMIDA - PRETO R$ 567,15 no pix ou R$ 465,06 CLUBE. ou 5x de R$ 119,40 sem juros",
-          "url": null
         }
       ],
-      "promocoes_novas": [],
-      "promocoes_encerradas": [],
-      "lancamentos_novos": []
+      "promocoes_novas": [
+        "compra rápida + 40% OFF 40% OFF CALÇA FOZ ALGODÃO - CARAMELO R$ 277,59 no pix R$ 487,00 ou 2x de R$ 146,10 sem juros"
+      ],
+      "promocoes_encerradas": [
+        "compra rápida + 40% OFF 40% OFF CALÇA FOZ ALGODÃO - CARAMELO R$ 277,59 no pix ou R$ 277,59 CLUBE. R$ 487,00 ou 2x de R$ 146,10 sem juros"
+      ],
+      "lancamentos_novos": [
+        "compra rápida + Lançamento Mais vendido",
+        "Lançamento Mais vendido",
+        "compra rápida + Lançamento CAMISETA ESSENCIAL ALGODÃO PIMA ZERØ - PRETO R$ 244,15 no pix ou R$ 200,20 CLUBE. ou 2x de R$ 128,50 sem juros"
+      ]
     },
     "nike": {
       "nome": "Nike",
