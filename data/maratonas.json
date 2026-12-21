@@ -1,17 +1,7 @@
 {
-  "atualizado_em": "2026-12-07",
+  "atualizado_em": "2026-12-21",
   "descricao": "Maratonas (42K) do Brasil. A tela do calendario MIRO le este arquivo. Provas que ja passaram sao escondidas pela propria tela. Fontes: sites oficiais, Ticket Sports, Sympla, Sprinta, Road Runners, running.life.",
   "provas": [
-    {
-      "id": "pomerode-2026-10-17",
-      "uf": "SC",
-      "name": "Maratona Internacional de Pomerode",
-      "city": "Pomerode",
-      "date": "2026-10-17",
-      "dateLabel": "17 de outubro de 2026",
-      "distancia": "42K",
-      "url": "https://vemcorrer.com/evento/345-maratona-internacional-de-pomerode-2026"
-    },
     {
       "id": "brasilia-city-cross-2026-10-25",
       "uf": "DF",
@@ -237,8 +227,8 @@
       "uf": "AM",
       "name": "Maratona Internacional de Manaus",
       "city": "Manaus",
-      "date": "2027-03-27",
-      "dateLabel": "27 de março de 2027",
+      "date": "2027-03-28",
+      "dateLabel": "28 de março de 2027 (evento em 27 e 28/03)",
       "distancia": "42K",
       "url": "https://app.sprinta.com.br/event/1401976a689d5d1dd81"
     },
@@ -468,7 +458,7 @@
       "name": "Maratona Internacional de Maceió",
       "city": "Maceió",
       "date": "2027-07-31",
-      "dateLabel": "31 de julho de 2027 (evento até 1º de agosto)",
+      "dateLabel": "31 de julho e 1º de agosto de 2027 (dia dos 42K a confirmar)",
       "distancia": "42K",
       "url": "https://www.ticketsports.com.br/e/MARATONA+INTERNACIONAL+DE+MACEI%C3%93+2027-88060"
     },
@@ -478,7 +468,7 @@
       "name": "Maratona de Vitória",
       "city": "Vitória",
       "date": "2027-08-29",
-      "dateLabel": "29 de agosto de 2027 (dia dos 42K a confirmar)",
+      "dateLabel": "29 de agosto de 2027",
       "distancia": "42K",
       "url": "https://www.ticketsports.com.br/e/MARATONA-DE-VIT%C3%93RIA-2027-88251"
     },
@@ -531,6 +521,456 @@
       "dateLabel": "25 de setembro de 2027",
       "distancia": "42K",
       "url": "https://www.ticketsports.com.br/e/MARATONA+DE+CRICI%C3%9AMA+2027-88611"
+    },
+    {
+      "id": "baturite-2026-12-27",
+      "uf": "CE",
+      "name": "9ª Maratona Internacional da Virada",
+      "city": "Baturité",
+      "date": "2026-12-27",
+      "dateLabel": "27 de dezembro de 2026",
+      "distancia": "42K",
+      "url": "https://tempuscrono.com.br/eventos/9a-maratona-internacional-da-virada/"
+    },
+    {
+      "id": "juazeiro-do-norte-2027-01-17",
+      "uf": "CE",
+      "name": "Maratona Kariri",
+      "city": "Juazeiro do Norte",
+      "date": "2027-01-17",
+      "dateLabel": "17 de janeiro de 2027",
+      "distancia": "42K",
+      "url": "https://sportix.com.vc/e/maratonakariri"
+    },
+    {
+      "id": "mossoro-2027-01-30",
+      "uf": "RN",
+      "name": "Maratona Rota do Sol Nascente",
+      "city": "Mossoró",
+      "date": "2027-01-30",
+      "dateLabel": "30 e 31 de janeiro de 2027 (dia dos 42K a confirmar)",
+      "distancia": "42K",
+      "url": "https://tiquet.com.br/evento/2027-17-maratona-rota-do-sol-nascente/"
+    },
+    {
+      "id": "goiania-raras-2027-02-21",
+      "uf": "GO",
+      "name": "1ª Maratona Raras",
+      "city": "Goiânia",
+      "date": "2027-02-21",
+      "dateLabel": "21 de fevereiro de 2027",
+      "distancia": "42K",
+      "url": null
+    },
+    {
+      "id": "boa-vista-2027-02-21",
+      "uf": "RR",
+      "name": "2ª Maratona Internacional de Boa Vista",
+      "city": "Boa Vista",
+      "date": "2027-02-21",
+      "dateLabel": "21 de fevereiro de 2027",
+      "distancia": "42K",
+      "url": "https://inscricoesroraima.com.br/corridas/mibvb-2027"
+    },
+    {
+      "id": "rio-de-janeiro-wtr-2027-03-13",
+      "uf": "RJ",
+      "name": "WTR Floresta da Tijuca (42K trail)",
+      "city": "Rio de Janeiro",
+      "date": "2027-03-13",
+      "dateLabel": "13 de março de 2027",
+      "distancia": "42K",
+      "url": "https://www.ticketsports.com.br/e/wtr-floresta-da-tijuca-2027-88847"
+    },
+    {
+      "id": "teresina-2027-03-14",
+      "uf": "PI",
+      "name": "Maratona de Teresina",
+      "city": "Teresina",
+      "date": "2027-03-14",
+      "dateLabel": "14 de março de 2027",
+      "distancia": "42K",
+      "url": "https://piauicronno.com.br/e/maratona-de-teresina-2027-10km-42km-desafio"
+    },
+    {
+      "id": "mucuge-2027-03-27",
+      "uf": "BA",
+      "name": "Corrida Santa (42K trail)",
+      "city": "Mucugê",
+      "date": "2027-03-27",
+      "dateLabel": "27 de março de 2027",
+      "distancia": "42K",
+      "url": "https://www.races.com.br/corridasanta2027"
+    },
+    {
+      "id": "sao-jose-do-rio-preto-2027-04-25",
+      "uf": "SP",
+      "name": "2ª Seguralta Marathon",
+      "city": "São José do Rio Preto",
+      "date": "2027-04-25",
+      "dateLabel": "25 de abril de 2027",
+      "distancia": "42K",
+      "url": null
+    },
+    {
+      "id": "goiania-2027-05-09",
+      "uf": "GO",
+      "name": "4ª Maratona Internacional de Goiânia",
+      "city": "Goiânia",
+      "date": "2027-05-09",
+      "dateLabel": "9 de maio de 2027",
+      "distancia": "42K",
+      "url": null
+    },
+    {
+      "id": "feira-de-santana-2027-05-16",
+      "uf": "BA",
+      "name": "3ª Maratona de Feira de Santana",
+      "city": "Feira de Santana",
+      "date": "2027-05-16",
+      "dateLabel": "16 de maio de 2027",
+      "distancia": "42K",
+      "url": null
+    },
+    {
+      "id": "uberlandia-2027-05-16",
+      "uf": "MG",
+      "name": "10ª Maratona Nilson Lima de Uberlândia",
+      "city": "Uberlândia",
+      "date": "2027-05-16",
+      "dateLabel": "16 de maio de 2027 (evento em 15 e 16/05)",
+      "distancia": "42K",
+      "url": "https://www.ticketsports.com.br/e/MNL+X+-+MARATONA+NILSON+LIMA+DE+UBERLANDIA+2027+-+10%C2%AA+edi%C3%A7%C3%A3o-87119"
+    },
+    {
+      "id": "sao-paulo-asics-2027-05-16",
+      "uf": "SP",
+      "name": "ASICS Golden Run (maratona)",
+      "city": "São Paulo",
+      "date": "2027-05-16",
+      "dateLabel": "16 de maio de 2027",
+      "distancia": "42K",
+      "url": "https://www.ticketsports.com.br/e/asics-golden-run-2027---etapa-sp-89064"
+    },
+    {
+      "id": "rio-claro-2027-05-16",
+      "uf": "SP",
+      "name": "Desafio da Floresta (42K trail)",
+      "city": "Rio Claro",
+      "date": "2027-05-16",
+      "dateLabel": "16 de maio de 2027",
+      "distancia": "42K",
+      "url": "https://www.ticketsports.com.br/e/desafio-da-floresta-88340"
+    },
+    {
+      "id": "maria-da-fe-2027-06-06",
+      "uf": "MG",
+      "name": "8ª Corrida nos Olivais (42K trail)",
+      "city": "Maria da Fé",
+      "date": "2027-06-06",
+      "dateLabel": "6 de junho de 2027",
+      "distancia": "42K",
+      "url": "https://www.portaldascorridas.com.br/event-details/8-corrida-nos-olivais-2027"
+    },
+    {
+      "id": "belo-horizonte-internacional-2027-06-20",
+      "uf": "MG",
+      "name": "2ª Maratona Internacional de Belo Horizonte",
+      "city": "Belo Horizonte",
+      "date": "2027-06-20",
+      "dateLabel": "20 de junho de 2027",
+      "distancia": "42K",
+      "url": null
+    },
+    {
+      "id": "florianopolis-costao-2027-07-10",
+      "uf": "SC",
+      "name": "Mountain do Costão do Santinho (42K trail)",
+      "city": "Florianópolis",
+      "date": "2027-07-10",
+      "dateLabel": "10 de julho de 2027",
+      "distancia": "42K",
+      "url": "https://www.sympla.com.br/evento/mountain-do-costao-do-santinho-2027/3615498"
+    },
+    {
+      "id": "aguas-da-prata-2027-07-17",
+      "uf": "SP",
+      "name": "7ª Etapa Guará Trail Run (42K trail)",
+      "city": "Águas da Prata",
+      "date": "2027-07-17",
+      "dateLabel": "17 de julho de 2027",
+      "distancia": "42K",
+      "url": "https://www.ticketsports.com.br/e/7a-etapa-guara-trail-run-2027-88389"
+    },
+    {
+      "id": "campinas-oficial-2027-07-18",
+      "uf": "SP",
+      "name": "10ª Maratona Oficial de Campinas",
+      "city": "Campinas",
+      "date": "2027-07-18",
+      "dateLabel": "18 de julho de 2027",
+      "distancia": "42K",
+      "url": null
+    },
+    {
+      "id": "natal-2027-07-25",
+      "uf": "RN",
+      "name": "Maratona de Natal",
+      "city": "Natal",
+      "date": "2027-07-25",
+      "dateLabel": "25 de julho de 2027",
+      "distancia": "42K",
+      "url": "https://www.ticketsports.com.br/e/MARATONA+NATAL+-+2027-87879"
+    },
+    {
+      "id": "matinhos-2027-07-31",
+      "uf": "PR",
+      "name": "2ª Maratona do Litoral do Paraná",
+      "city": "Matinhos",
+      "date": "2027-07-31",
+      "dateLabel": "31 de julho e 1º de agosto de 2027 (dia dos 42K a confirmar)",
+      "distancia": "42K",
+      "url": "https://www.ticketsports.com.br/e/MARATONA+DO+LITORAL-88915"
+    },
+    {
+      "id": "maringa-2027-07-31",
+      "uf": "PR",
+      "name": "Maratona Internacional de Maringá",
+      "city": "Maringá",
+      "date": "2027-07-31",
+      "dateLabel": "31 de julho e 1º de agosto de 2027 (dia dos 42K a confirmar)",
+      "distancia": "42K",
+      "url": "https://www.ticketsports.com.br/e/MARATONA+INTERNACIONAL+DE+MARING%C3%81+-+2027-89049"
+    },
+    {
+      "id": "brasilia-live-2027-08-01",
+      "uf": "DF",
+      "name": "2ª Maratona Live! 42K",
+      "city": "Brasília",
+      "date": "2027-08-01",
+      "dateLabel": "1º de agosto de 2027",
+      "distancia": "42K",
+      "url": null
+    },
+    {
+      "id": "joao-pessoa-2027-08-08",
+      "uf": "PB",
+      "name": "7ª Maratona Internacional de João Pessoa",
+      "city": "João Pessoa",
+      "date": "2027-08-08",
+      "dateLabel": "8 de agosto de 2027",
+      "distancia": "42K",
+      "url": null
+    },
+    {
+      "id": "resende-2027-08-15",
+      "uf": "RJ",
+      "name": "A Muralha Up and Down Marathon",
+      "city": "Resende",
+      "date": "2027-08-15",
+      "dateLabel": "15 de agosto de 2027",
+      "distancia": "42K",
+      "url": "https://www.amuralha.com.br/"
+    },
+    {
+      "id": "niteroi-2027-08-15",
+      "uf": "RJ",
+      "name": "6ª Maratona de Niterói",
+      "city": "Niterói",
+      "date": "2027-08-15",
+      "dateLabel": "agosto de 2027 (data exata a confirmar)",
+      "distancia": "42K",
+      "url": "https://maratonadeniteroi.com.br/"
+    },
+    {
+      "id": "taubate-2027-08-22",
+      "uf": "SP",
+      "name": "2ª Maratona de Taubaté",
+      "city": "Taubaté",
+      "date": "2027-08-22",
+      "dateLabel": "22 de agosto de 2027",
+      "distancia": "42K",
+      "url": null
+    },
+    {
+      "id": "sao-paulo-fila-2027-08-22",
+      "uf": "SP",
+      "name": "Maratona Fila",
+      "city": "São Paulo",
+      "date": "2027-08-22",
+      "dateLabel": "22 de agosto de 2027",
+      "distancia": "42K",
+      "url": "https://www.ticketsports.com.br/e/MARATONA+FILA+2027-89260"
+    },
+    {
+      "id": "goiania-movimento-2027-08-29",
+      "uf": "GO",
+      "name": "14ª Maratona em Movimento",
+      "city": "Goiânia",
+      "date": "2027-08-29",
+      "dateLabel": "29 de agosto de 2027",
+      "distancia": "42K",
+      "url": null
+    },
+    {
+      "id": "recife-2027-09-05",
+      "uf": "PE",
+      "name": "Maratona Internacional de Pernambuco",
+      "city": "Recife",
+      "date": "2027-09-05",
+      "dateLabel": "5 de setembro de 2027",
+      "distancia": "42K",
+      "url": "https://www.movnow.com.br/eventos/323-maratona-internacional-de-pernambuco"
+    },
+    {
+      "id": "bonito-2027-09-05",
+      "uf": "MS",
+      "name": "Maratona de Bonito",
+      "city": "Bonito",
+      "date": "2027-09-05",
+      "dateLabel": "5 de setembro de 2027",
+      "distancia": "42K",
+      "url": "https://www.ticketsports.com.br/e/maratona-de-bonito-89115"
+    },
+    {
+      "id": "uberaba-2027-09-12",
+      "uf": "MG",
+      "name": "Maratona Geoparque Uberaba",
+      "city": "Uberaba",
+      "date": "2027-09-12",
+      "dateLabel": "12 de setembro de 2027",
+      "distancia": "42K",
+      "url": "https://sportbro.com.br/v3/maratona-geoparque-uberaba-2027"
+    },
+    {
+      "id": "sao-jose-dos-campos-2027-09-19",
+      "uf": "SP",
+      "name": "2ª Maratona de São José dos Campos",
+      "city": "São José dos Campos",
+      "date": "2027-09-19",
+      "dateLabel": "19 de setembro de 2027",
+      "distancia": "42K",
+      "url": null
+    },
+    {
+      "id": "salvador-2027-09-26",
+      "uf": "BA",
+      "name": "Maratona Salvador",
+      "city": "Salvador",
+      "date": "2027-09-26",
+      "dateLabel": "26 de setembro de 2027 (evento em 25 e 26/09)",
+      "distancia": "42K",
+      "url": "https://www.ticketsports.com.br/e/MARATONA+SALVADOR+2027-88571"
+    },
+    {
+      "id": "campinas-integracao-2027-09-26",
+      "uf": "SP",
+      "name": "42ª Corrida Integração (maratona)",
+      "city": "Campinas",
+      "date": "2027-09-26",
+      "dateLabel": "26 de setembro de 2027",
+      "distancia": "42K",
+      "url": "https://www.ticketsports.com.br/e/42-corrida-integracao-campinas-2027-89066"
+    },
+    {
+      "id": "rio-de-janeiro-rio42k-2027-10-03",
+      "uf": "RJ",
+      "name": "Rio 42K",
+      "city": "Rio de Janeiro",
+      "date": "2027-10-03",
+      "dateLabel": "3 de outubro de 2027",
+      "distancia": "42K",
+      "url": null
+    },
+    {
+      "id": "pelotas-2027-10-10",
+      "uf": "RS",
+      "name": "5ª Maratona Sesc de Pelotas",
+      "city": "Pelotas",
+      "date": "2027-10-10",
+      "dateLabel": "10 de outubro de 2027",
+      "distancia": "42K",
+      "url": null
+    },
+    {
+      "id": "santa-maria-2027-10-10",
+      "uf": "RS",
+      "name": "5ª Maratona de Santa Maria",
+      "city": "Santa Maria",
+      "date": "2027-10-10",
+      "dateLabel": "10 de outubro de 2027",
+      "distancia": "42K",
+      "url": null
+    },
+    {
+      "id": "florianopolis-jurere-2027-10-10",
+      "uf": "SC",
+      "name": "Jurerê Marathon",
+      "city": "Florianópolis",
+      "date": "2027-10-10",
+      "dateLabel": "10 de outubro de 2027 (evento em 9 e 10/10)",
+      "distancia": "42K",
+      "url": "https://www.ticketsports.com.br/e/jurere-marathon-or-hospital-sos-cardio-2027-88792"
+    },
+    {
+      "id": "araxa-2027-10-16",
+      "uf": "MG",
+      "name": "Terras Raras Trail Run (42K trail)",
+      "city": "Araxá",
+      "date": "2027-10-16",
+      "dateLabel": "16 de outubro de 2027",
+      "distancia": "42K",
+      "url": "https://www.rnsports.com.br/event-details/terras-raras-trail-run-2027"
+    },
+    {
+      "id": "pomerode-2027-10-24",
+      "uf": "SC",
+      "name": "Maratona Internacional de Pomerode",
+      "city": "Pomerode",
+      "date": "2027-10-24",
+      "dateLabel": "24 de outubro de 2027 (evento em 23 e 24/10)",
+      "distancia": "42K",
+      "url": "https://vemcorrer.com/evento/397-maratona-internacional-de-pomerode-2027"
+    },
+    {
+      "id": "aracaju-2027-10-31",
+      "uf": "SE",
+      "name": "Maratona Internacional de Aracaju",
+      "city": "Aracaju",
+      "date": "2027-10-31",
+      "dateLabel": "31 de outubro de 2027 (evento em 30 e 31/10)",
+      "distancia": "42K",
+      "url": "https://www.ticketsports.com.br/e/maratona-internacional-de-aracaju-2027-89069"
+    },
+    {
+      "id": "sorocaba-2027-11-15",
+      "uf": "SP",
+      "name": "10ª Maratona de Sorocaba",
+      "city": "Sorocaba",
+      "date": "2027-11-15",
+      "dateLabel": "15 de novembro de 2027",
+      "distancia": "42K",
+      "url": null
+    },
+    {
+      "id": "curitiba-2027-11-15",
+      "uf": "PR",
+      "name": "Maratona de Curitiba",
+      "city": "Curitiba",
+      "date": "2027-11-15",
+      "dateLabel": "novembro de 2027 (data exata a confirmar)",
+      "distancia": "42K",
+      "url": "https://maratonadecuritiba.com.br/"
+    },
+    {
+      "id": "brasilia-monumental-2027-11-28",
+      "uf": "DF",
+      "name": "Maratona Monumental de Brasília",
+      "city": "Brasília",
+      "date": "2027-11-28",
+      "dateLabel": "28 de novembro de 2027",
+      "distancia": "42K",
+      "url": "https://www.ticketsports.com.br/e/MARATONA+MONUMENTAL+DE+BRAS%C3%8DLIA+2027-88993"
     }
   ]
 }
