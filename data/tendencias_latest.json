@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-22T14:44:23.865199+00:00",
+  "coletado_em": "2026-12-23T14:34:32.981545+00:00",
   "concorrentes": {
     "seekdopa": {
       "nome": "Seekdopa",
@@ -56,11 +56,11 @@
         "FRETE GRÁTIS | ACIMA DE R$399 CASHBACK | 15% DE VOLTA ENTREGA HOJE EM BH | ATÉ 11H30 COMPRAS NO PIX | GANHE 5% EXTRA",
         "FRETE GRÁTIS | ACIMA DE R$399",
         "Frete Grátis acima de R$399",
-        "SÓ HOJE: 10% OFF aplicado no carrinho",
         "GANHE 12% OFF",
         "CLUBE. Vörr | 18% OFF o ano todo + R$ 299 de volta",
-        "compra rápida + 40% OFF 40% OFF CAMISA GIBSON 100% LINHO - AMARELO R$ 453,15 no pix R$ 795,00 ou 4x de R$ 119,25 sem juros",
-        "compra rápida + 40% OFF"
+        "compra rápida + 40% OFF SÓ HOJE: +10% EXTRA",
+        "40% OFF SÓ HOJE: +10% EXTRA",
+        "40% OFF"
       ],
       "lancamentos": [
         {
@@ -97,16 +97,16 @@
         }
       ],
       "promocoes_novas": [
-        "compra rápida + 40% OFF 40% OFF CAMISA GIBSON 100% LINHO - AMARELO R$ 453,15 no pix R$ 795,00 ou 4x de R$ 119,25 sem juros"
+        "compra rápida + 40% OFF SÓ HOJE: +10% EXTRA",
+        "40% OFF SÓ HOJE: +10% EXTRA",
+        "40% OFF"
       ],
       "promocoes_encerradas": [
-        "compra rápida + 40% OFF 40% OFF CALÇA FOZ ALGODÃO - CARAMELO R$ 277,59 no pix R$ 487,00 ou 2x de R$ 146,10 sem juros"
+        "SÓ HOJE: 10% OFF aplicado no carrinho",
+        "compra rápida + 40% OFF",
+        "compra rápida + 40% OFF 40% OFF CAMISA GIBSON 100% LINHO - AMARELO R$ 453,15 no pix R$ 795,00 ou 4x de R$ 119,25 sem juros"
       ],
-      "lancamentos_novos": [
-        "compra rápida + Lançamento KIT BRAVO! 2 CAMISETAS ALGODÃO EGÍPCIO - PRETO R$ 237,41 no pix ou 2x de R$ 124,95 sem juros",
-        "compra rápida + Lançamento BOLSA AERO RIPSTOP E COURO LEGÍTIMO - PRETO R$ 852,15 no pix ou R$ 698,76 CLUBE. ou 6x de R$ 149,50 sem juros",
-        "compra rápida + Lançamento BONÉ CORE 100% CAMURÇA - MARROM R$ 189,91 no pix ou R$ 155,72 CLUBE. ou 1x de R$ 199,90 sem juros"
-      ]
+      "lancamentos_novos": []
     },
     "nike": {
       "nome": "Nike",
