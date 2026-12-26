@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-25T14:27:43.444354+00:00",
+  "coletado_em": "2026-12-26T13:54:50.717050+00:00",
   "concorrentes": {
     "seekdopa": {
       "nome": "Seekdopa",
@@ -53,14 +53,14 @@
       "url": "https://www.vorr.com.br",
       "erro": null,
       "promocoes": [
-        "FRETE GRÁTIS | ACIMA DE R$399 CASHBACK | 15% DE VOLTA COMPRAS NO PIX | GANHE 5% EXTRA",
+        "FRETE GRÁTIS | ACIMA DE R$399 CASHBACK EM DOBRO | 30% DE VOLTA COMPRAS NO PIX | GANHE 5% EXTRA",
         "FRETE GRÁTIS | ACIMA DE R$399",
+        "3 notificações Frete Grátis acima de R$399 Sorteio da bike: a cada R$400, 1 voucher Cashback em dobro: 30% de volta",
+        "Frete Grátis acima de R$399 Sorteio da bike: a cada R$400, 1 voucher Cashback em dobro: 30% de volta",
         "Frete Grátis acima de R$399",
         "SÓ HOJE: 10% OFF aplicado no carrinho",
         "GANHE 12% OFF",
-        "CLUBE. Vörr | 18% OFF o ano todo + R$ 299 de volta",
-        "compra rápida + 40% OFF 40% OFF CAMISA GIBSON 100% LINHO - AMARELO R$ 453,15 no pix R$ 795,00 ou 4x de R$ 119,25 sem juros",
-        "compra rápida + 40% OFF"
+        "compra rápida + 40% OFF 40% OFF CAMISA GIBSON 100% LINHO - AMARELO R$ 453,15 no pix R$ 795,00 ou 4x de R$ 119,25 sem juros"
       ],
       "lancamentos": [
         {
@@ -96,12 +96,17 @@
           "url": null
         }
       ],
-      "promocoes_novas": [],
-      "promocoes_encerradas": [],
-      "lancamentos_novos": [
-        "compra rápida + Lançamento KIT BRAVO! 2 CAMISETAS ALGODÃO EGÍPCIO - PRETO R$ 237,41 no pix ou 2x de R$ 124,95 sem juros",
-        "compra rápida + Lançamento BERMUDA NERVURA LINHO - CARAMELO R$ 332,41 no pix ou R$ 272,57 CLUBE. ou 3x de R$ 116,63 sem juros"
-      ]
+      "promocoes_novas": [
+        "FRETE GRÁTIS | ACIMA DE R$399 CASHBACK EM DOBRO | 30% DE VOLTA COMPRAS NO PIX | GANHE 5% EXTRA",
+        "3 notificações Frete Grátis acima de R$399 Sorteio da bike: a cada R$400, 1 voucher Cashback em dobro: 30% de volta",
+        "Frete Grátis acima de R$399 Sorteio da bike: a cada R$400, 1 voucher Cashback em dobro: 30% de volta"
+      ],
+      "promocoes_encerradas": [
+        "CLUBE. Vörr | 18% OFF o ano todo + R$ 299 de volta",
+        "FRETE GRÁTIS | ACIMA DE R$399 CASHBACK | 15% DE VOLTA COMPRAS NO PIX | GANHE 5% EXTRA",
+        "compra rápida + 40% OFF"
+      ],
+      "lancamentos_novos": []
     },
     "nike": {
       "nome": "Nike",
