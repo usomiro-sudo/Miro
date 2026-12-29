@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-28T17:26:01.466212+00:00",
+  "coletado_em": "2026-12-29T15:32:55.498357+00:00",
   "concorrentes": {
     "seekdopa": {
       "nome": "Seekdopa",
@@ -53,62 +53,69 @@
       "url": "https://www.vorr.com.br",
       "erro": null,
       "promocoes": [
-        "FRETE GRÁTIS | ACIMA DE R$399 CASHBACK EM DOBRO | 30% DE VOLTA COMPRAS NO PIX | GANHE 5% EXTRA",
+        "FRETE GRÁTIS | ACIMA DE R$399 CASHBACK | 30% DE VOLTA COMPRAS NO PIX | GANHE 5% EXTRA",
         "FRETE GRÁTIS | ACIMA DE R$399",
-        "2 notificações Frete Grátis acima de R$399 Cashback em dobro: 30% de volta",
-        "Frete Grátis acima de R$399 Cashback em dobro: 30% de volta",
+        "Réveillon Mais vendidos Kits até 20% off CLÜBE",
+        "Kits até 20% off",
+        "Réveillon Mais vendidos Kits até 20% off Jornal Endörfina Lojas e contato Minha conta",
+        "CLÜBE 18% off no site, exceto Outlet",
         "Frete Grátis acima de R$399",
-        "SÓ HOJE: 10% OFF aplicado no carrinho",
-        "GANHE 12% OFF",
-        "compra rápida + 40% OFF 40% OFF CAMISA GIBSON 100% LINHO - AMARELO R$ 453,15 no pix R$ 795,00 ou 4x de R$ 119,25 sem juros"
+        "Corridas Vörr com desconto"
       ],
       "lancamentos": [
         {
-          "texto": "NOVA COLEÇÃO VERÃO 27' OFFLINE COMPRAR AGORA",
+          "texto": "Nova coleção Verão 27 Offline Ver lançamentos",
           "url": "https://www.vorr.com.br/collections/lancamentos-vorr-brasil"
         },
         {
-          "texto": "NOVA COLEÇÃO",
+          "texto": "Nova coleção",
           "url": null
         },
         {
-          "texto": "compra rápida + Lançamento",
+          "texto": "Ver lançamentos",
           "url": null
         },
         {
-          "texto": "Lançamento",
+          "texto": "Encontre uma Vörr perto de você em BH Ver todas as lojas Fique por dentro dos lançamentos E-mail",
           "url": null
         },
         {
-          "texto": "compra rápida + Lançamento SANDÁLIA LEVE 100% EVA - AREIA ou R$ 153,46 CLUBE. ou 1x de R$ 197,00 sem juros",
+          "texto": "Fique por dentro dos lançamentos E-mail",
           "url": null
         },
         {
-          "texto": "compra rápida + Lançamento BOLSA AERO RIPSTOP E COURO LEGÍTIMO - PRETO R$ 852,15 no pix ou R$ 698,76 CLUBE. ou 6x de R$ 149,50 sem juros",
+          "texto": "Fique por dentro dos lançamentos",
           "url": null
         },
         {
-          "texto": "compra rápida + Lançamento 15% OFF",
-          "url": null
-        },
-        {
-          "texto": "Lançamento 15% OFF",
+          "texto": "Aproveite! Seu cupom de 12% está aqui. É só colar na sacola. BEMVINDO Copiar Ver lançamentos",
           "url": null
         }
       ],
       "promocoes_novas": [
-        "2 notificações Frete Grátis acima de R$399 Cashback em dobro: 30% de volta",
-        "Frete Grátis acima de R$399 Cashback em dobro: 30% de volta"
+        "FRETE GRÁTIS | ACIMA DE R$399 CASHBACK | 30% DE VOLTA COMPRAS NO PIX | GANHE 5% EXTRA",
+        "Réveillon Mais vendidos Kits até 20% off CLÜBE",
+        "Kits até 20% off",
+        "Réveillon Mais vendidos Kits até 20% off Jornal Endörfina Lojas e contato Minha conta",
+        "CLÜBE 18% off no site, exceto Outlet",
+        "Corridas Vörr com desconto"
       ],
       "promocoes_encerradas": [
-        "3 notificações Frete Grátis acima de R$399 Sorteio da bike: a cada R$400, 1 voucher Cashback em dobro: 30% de volta",
-        "Frete Grátis acima de R$399 Sorteio da bike: a cada R$400, 1 voucher Cashback em dobro: 30% de volta"
+        "2 notificações Frete Grátis acima de R$399 Cashback em dobro: 30% de volta",
+        "FRETE GRÁTIS | ACIMA DE R$399 CASHBACK EM DOBRO | 30% DE VOLTA COMPRAS NO PIX | GANHE 5% EXTRA",
+        "Frete Grátis acima de R$399 Cashback em dobro: 30% de volta",
+        "GANHE 12% OFF",
+        "SÓ HOJE: 10% OFF aplicado no carrinho",
+        "compra rápida + 40% OFF 40% OFF CAMISA GIBSON 100% LINHO - AMARELO R$ 453,15 no pix R$ 795,00 ou 4x de R$ 119,25 sem juros"
       ],
       "lancamentos_novos": [
-        "compra rápida + Lançamento SANDÁLIA LEVE 100% EVA - AREIA ou R$ 153,46 CLUBE. ou 1x de R$ 197,00 sem juros",
-        "compra rápida + Lançamento BOLSA AERO RIPSTOP E COURO LEGÍTIMO - PRETO R$ 852,15 no pix ou R$ 698,76 CLUBE. ou 6x de R$ 149,50 sem juros",
-        "compra rápida + Lançamento 15% OFF",
-        "Lançamento 15% OFF"
+        "Nova coleção Verão 27 Offline Ver lançamentos",
+        "Nova coleção",
+        "Ver lançamentos",
+        "Encontre uma Vörr perto de você em BH Ver todas as lojas Fique por dentro dos lançamentos E-mail",
+        "Fique por dentro dos lançamentos E-mail",
+        "Fique por dentro dos lançamentos",
+        "Aproveite! Seu cupom de 12% está aqui. É só colar na sacola. BEMVINDO Copiar Ver lançamentos"
       ]
     },
     "nike": {
