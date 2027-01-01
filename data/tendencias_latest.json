@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-31T14:59:51.142715+00:00",
+  "coletado_em": "2027-01-01T15:30:08.369654+00:00",
   "concorrentes": {
     "seekdopa": {
       "nome": "Seekdopa",
@@ -53,14 +53,14 @@
       "url": "https://www.vorr.com.br",
       "erro": null,
       "promocoes": [
-        "FRETE GRÁTIS | ACIMA DE R$399 CASHBACK | 30% DE VOLTA COMPRAS NO PIX | GANHE 5% EXTRA",
+        "FRETE GRÁTIS | ACIMA DE R$399 CASHBACK | 15% DE VOLTA COMPRAS NO PIX | GANHE 5% EXTRA",
         "FRETE GRÁTIS | ACIMA DE R$399",
         "Réveillon Mais vendidos Kits até 20% off CLÜBE",
         "Kits até 20% off",
         "Réveillon Mais vendidos Kits até 20% off Jornal Endörfina Lojas e contato Minha conta",
         "CLÜBE 18% off no site, exceto Outlet",
         "Frete Grátis acima de R$399",
-        "30% off Tênis endörfina bull camurça · Branco e preto R$ 375,90 R$ 537 R$ 357,11 no Pix 34 35 36 37 38 39"
+        "Benefícios da semana Ver o Outlet 10% extra no Outlet, direto na sacola Frete grátis acima de R$ 399 5% off no Pix"
       ],
       "lancamentos": [
         {
@@ -93,10 +93,12 @@
         }
       ],
       "promocoes_novas": [
-        "30% off Tênis endörfina bull camurça · Branco e preto R$ 375,90 R$ 537 R$ 357,11 no Pix 34 35 36 37 38 39"
+        "FRETE GRÁTIS | ACIMA DE R$399 CASHBACK | 15% DE VOLTA COMPRAS NO PIX | GANHE 5% EXTRA",
+        "Benefícios da semana Ver o Outlet 10% extra no Outlet, direto na sacola Frete grátis acima de R$ 399 5% off no Pix"
       ],
       "promocoes_encerradas": [
-        "Corridas Vörr com desconto"
+        "30% off Tênis endörfina bull camurça · Branco e preto R$ 375,90 R$ 537 R$ 357,11 no Pix 34 35 36 37 38 39",
+        "FRETE GRÁTIS | ACIMA DE R$399 CASHBACK | 30% DE VOLTA COMPRAS NO PIX | GANHE 5% EXTRA"
       ],
       "lancamentos_novos": []
     },
